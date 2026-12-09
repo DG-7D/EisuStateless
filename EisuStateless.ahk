@@ -40,3 +40,5 @@ ImeOff()
     Send("{vk1a}")
     _lastImeOn := false
 }
+
+*CapsLock::return

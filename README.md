@@ -18,7 +18,7 @@ USキーボードのCaps LockキーもJISキーボードの英数キーも同じ
 
 このスクリプトでは、`VK_OEM_ATTN`の単押しと二度押し(前回から500 ms以内の入力)を区別し、一度目を`VK_IME_OFF`、二度目を`VK_IME_ON`に置き換えることで、最初の状態によらず押した回数でIMEのON/OFFが決定されるようにしています。
 
-`VK_CAPITAL`のほうは特に触っていないので各自で煮るなり焼くなりしてください。
+また、`EisuStateless.ahk`は`VK_CAPITAL`を握り潰しており、Caps Lockとしての機能は失われます。`EisuStatelessCaps.ahk`では触れていないので、別途リマップなどしたい場合はこちらを利用してください。
 
 ## 導入
 
